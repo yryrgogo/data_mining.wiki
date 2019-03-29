@@ -28,6 +28,8 @@ https://eng.uber.com/neural-networks-uncertainty-estimation/
 > 3. Long Short-Term Memory Model: A vanilla stacked LSTM with a similar size as Uber’s prediction model. Specifically, a two-layer sacked LSTM is constructed with 128 and 32 hidden states, respectively, followed by a fully connected layer for the final output. This neural network also takes the 28 days as input and predicts the next day.
 > 4. Uber’s Model: Our model with an encoder-decoder framework and a prediction network, as displayed in Figure 1.
 
+評価指標はSMAPE(https://en.wikipedia.org/wiki/Symmetric_mean_absolute_percentage_error)
+
 
 
 
