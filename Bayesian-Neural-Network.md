@@ -1,5 +1,7 @@
-### Uber Blog
+## Uber Blog
 https://eng.uber.com/neural-networks-uncertainty-estimation/
+
+### Measurment of prediction uncertainty
 
 > Therefore, we propose that a complete measurement of prediction uncertainty should be composed of model uncertainty, model misspecification, and inherent noise level.  
 
@@ -15,4 +17,14 @@ https://eng.uber.com/neural-networks-uncertainty-estimation/
 > Our samples are constructed using a sliding window where each sample contains the previous 28 days as input and aims to forecast the upcoming day. The raw data is log-transformed to alleviate exponential effects.
 
 - 学習データは異常値の影響を小さくする為に対数をとってる。
-- 直近28日を学習サンプルの1グループとしているが、全ての値は28日の初日の値を減算している。これはその時期のトレンド成分を学習させないため。
+- 直近28日を学習サンプルの1グループとしているが、全ての値は28日の初日の値を減算している。これはその時期のトレンド成分を学習させないため。予測後に逆変換をかける。
+
+### Prediction Performance
+
+> We compared the prediction accuracy among four different models:
+> 
+> Last-Day Model: A naive model that uses the last day’s completed trips as the prediction for the next day.
+> Quantile Random Forest (QRF) Model: Based on the naive last-day prediction, a quantile random forest is further trained to estimate the holiday lifts (i.e., the ratio to adjust the forecast during holidays). The final prediction is calculated from the last-day forecast multiplied by the estimated ratio.
+> Long Short-Term Memory Model: A vanilla stacked LSTM with a similar size as Uber’s prediction model. Specifically, a two-layer sacked LSTM is constructed with 128 and 32 hidden states, respectively, followed by a fully connected layer for the final output. This neural network also takes the 28 days as input and predicts the next day.
+> Uber’s Model: Our model with an encoder-decoder framework and a prediction network, as displayed in Figure 1.
+
