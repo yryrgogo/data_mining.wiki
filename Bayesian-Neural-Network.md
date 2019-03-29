@@ -23,8 +23,11 @@ https://eng.uber.com/neural-networks-uncertainty-estimation/
 
 > We compared the prediction accuracy among four different models:
 > 
-> Last-Day Model: A naive model that uses the last day’s completed trips as the prediction for the next day.
-> Quantile Random Forest (QRF) Model: Based on the naive last-day prediction, a quantile random forest is further trained to estimate the holiday lifts (i.e., the ratio to adjust the forecast during holidays). The final prediction is calculated from the last-day forecast multiplied by the estimated ratio.
-> Long Short-Term Memory Model: A vanilla stacked LSTM with a similar size as Uber’s prediction model. Specifically, a two-layer sacked LSTM is constructed with 128 and 32 hidden states, respectively, followed by a fully connected layer for the final output. This neural network also takes the 28 days as input and predicts the next day.
-> Uber’s Model: Our model with an encoder-decoder framework and a prediction network, as displayed in Figure 1.
+> 1. Last-Day Model: A naive model that uses the last day’s completed trips as the prediction for the next day.
+> 2. Quantile Random Forest (QRF) Model: Based on the naive last-day prediction, a quantile random forest is further trained to estimate the holiday lifts (i.e., the ratio to adjust the forecast during holidays). The final prediction is calculated from the last-day forecast multiplied by the estimated ratio.
+> 3. Long Short-Term Memory Model: A vanilla stacked LSTM with a similar size as Uber’s prediction model. Specifically, a two-layer sacked LSTM is constructed with 128 and 32 hidden states, respectively, followed by a fully connected layer for the final output. This neural network also takes the 28 days as input and predicts the next day.
+> 4. Uber’s Model: Our model with an encoder-decoder framework and a prediction network, as displayed in Figure 1.
+
+
+
 
