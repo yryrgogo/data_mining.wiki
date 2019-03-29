@@ -8,3 +8,6 @@ https://eng.uber.com/neural-networks-uncertainty-estimation/
 2. 予測誤差
 3. 事象固有のノイズ
 の3つを算出する必要がある。
+
+
+>Our encoder-decoder framework is constructed with two-layer LSTM cells containing 128 and 32 hidden states, respectively, and the prediction network is composed of three fully connected layers with tanh activation, containing 128, 64, and 16 hidden units, respectively.
