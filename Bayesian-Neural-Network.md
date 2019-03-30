@@ -30,6 +30,7 @@ https://eng.uber.com/neural-networks-uncertainty-estimation/
 
 評価指標はSMAPE(https://en.wikipedia.org/wiki/Symmetric_mean_absolute_percentage_error)
 
+モデルの不確実性としては、95%のサンプルが予測分布の区間内に収まった（？）  
+また、大晦日が最も不確実性が高いという納得のいく結果にもなった。  
 
-
-
+95%予測区間（信頼区間？）を出力することで、リアルタイム異常検知が可能になった。
