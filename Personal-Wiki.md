@@ -8,4 +8,6 @@
 
 ## Programming(python/C++)
 
+### C++
+
 ## Interests
