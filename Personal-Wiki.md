@@ -1,6 +1,11 @@
-個人メモ
-* Programming(python/C++)
-* Machine Learning
-* Statistics
-* Kaggle
-* Interests
+# 個人メモ
+
+## Kaggle
+
+## Machine Learning
+
+## Statistics
+
+## Programming(python/C++)
+
+## Interests
