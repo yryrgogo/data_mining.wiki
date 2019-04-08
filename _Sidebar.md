@@ -1,4 +1,5 @@
 * [[Home]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Home/_edit)
+* [[個人用Wiki]] [:pencil:]()
 * [[C++ 基礎編]] [:pencil:](https://github.com/yryrgogo/data_mining/wiki/CPP-Summary-(%E5%9F%BA%E7%A4%8E%E7%B7%A8))
 * [[C++ 超基礎編]] [:pencil:](https://github.com/yryrgogo/data_mining/wiki/CPP-Summary-(%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%B7%A8))
 * [[Event Reports]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Event-Reports/_edit)
