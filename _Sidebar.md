@@ -1,5 +1,5 @@
 * [[Home]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Home/_edit)
-* [[Reading]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Reading/_edit)
+* [[C++ 基礎編]] [:pencil:](https://github.com/yryrgogo/data_mining/wiki/CPP-Summary-(%E5%9F%BA%E7%A4%8E%E7%B7%A8))
 * [[Piled Books]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Piled-Books/_edit)
 * [[Event Reports]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Event-Reports/_edit)
 * [[Tips]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Tips/_edit)
