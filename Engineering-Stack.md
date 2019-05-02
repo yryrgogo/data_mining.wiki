@@ -4,6 +4,7 @@
 - BigQuery, Redshift, Postgres
 - Python, (C++)
 - AutoML(GCP, Datarobot API)
+- Neo4j
 
 ## Client Side
 - React Native
