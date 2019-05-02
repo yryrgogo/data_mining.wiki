@@ -1,4 +1,27 @@
-# 技術スタック
+# Business Stack
+
+## Analytics
+
+### Transaction
+
+### NLP
+
+### Image
+
+## Recommendation
+
+## Optimization
+
+## RPA
+
+## MLOps
+
+## AutoML
+
+## Zokusei
+
+
+# Technology Stack
 
 ## DataMining
 - BigQuery, Redshift, Postgres
