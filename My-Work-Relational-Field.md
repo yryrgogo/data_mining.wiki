@@ -33,7 +33,7 @@
 - React Native
 
 ## Server Side
-- Google Cloud Platform
+- Google Cloud Platform(GAE, GKE, GCE, GCS, Airflow...)
 - Kubernetes
 - Postgres, MYSQL
 
