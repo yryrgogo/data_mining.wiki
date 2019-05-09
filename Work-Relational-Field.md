@@ -1,4 +1,27 @@
-# 技術スタック
+# Business Field
+
+## Analytics
+
+### Transaction
+
+### NLP
+
+### Image
+
+## Recommendation
+
+## Optimization
+
+## RPA
+
+## MLOps
+
+## AutoML
+
+## Zokusei
+
+
+# Technology Stack
 
 ## DataMining
 - BigQuery, Redshift, Postgres
@@ -10,7 +33,7 @@
 - React Native
 
 ## Server Side
-- Google Cloud Platform
+- Google Cloud Platform(GAE, GKE, GCE, GCS, Airflow...)
 - Kubernetes
 - Postgres, MYSQL
 
