@@ -26,4 +26,14 @@ torch.utils.data.TensorDataset(x_train, feat_train, y_train)
 valid_loader = torch.utils.data.DataLoader(valid, batch_size=config.batch_size, shuffle=False)
 ```
 
+### Dropout
 
+* SpatialDropout
+
+各要素を独立にDropするのではなく、ある次元をまとめDropする.  
+引数としてnoise_shapeが必要.(どの次元においてSpatialDropoutを行うか)
+```
+# noise shape
+
+
+```
