@@ -30,10 +30,11 @@
 - Neo4j
 
 ## Client Side
-- React Native
+- JavaScript
+- React
 
 ## Server Side
-- Google Cloud Platform(GAE, GKE, GCE, GCS, Airflow...)
+- Google Cloud Platform(GAE, GKE, GCE, GCS, GCC...)
 - Kubernetes
 - Postgres, MYSQL
 
