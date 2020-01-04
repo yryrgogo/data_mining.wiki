@@ -1,8 +1,0 @@
-* [[Home]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Home/_edit)
-* [[個人用Wiki]] [:pencil:](https://github.com/yryrgogo/data_mining/wiki/Personal-Wiki)
-* [[C++ 基礎編]] [:pencil:](https://github.com/yryrgogo/data_mining/wiki/CPP-Summary-(%E5%9F%BA%E7%A4%8E%E7%B7%A8))
-* [[C++ 超基礎編]] [:pencil:](https://github.com/yryrgogo/data_mining/wiki/CPP-Summary-(%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%B7%A8))
-* [[Event Reports]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Event-Reports/_edit)
-* [[Tips]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Tips/_edit)
-* [[Problems]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Problems/_edit)
-* [[Impression of GitHub Wiki]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Impression-of-GitHub-Wiki/_edit)
